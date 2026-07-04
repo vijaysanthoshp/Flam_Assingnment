@@ -1,5 +1,3 @@
-# Parametric Curve Parameter Fitting
-
 ## Problem
 
 Given the parametric curve
